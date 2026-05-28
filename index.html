@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VebScout </title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header_container">
+            <div class="header_logo">
+                <a href="#"><h1>VebScout</h1></a>
+            </div>
+            <nav class="header_nav">
+                <ul class="header_list">
+                    <li><a href="#" class="active">Погода Live</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main_content">
+        <div class="container content_wrapper">
+            <div class="weather_card">
+                    <div class="weather_main">
+                    <div class="city_info">
+                        <span class="city_name" id="city-display">Загрузка...</span>
+                        <span class="date" id="current-date">--</span>
+                    </div>
+                    <div class="temp_wrapper">  
+                        <span id="temp" class="temp_value">--°C</span>
+                    </div>
+                </div>
+                
+                <div class="weather_footer">
+                    <div class="info_item">
+                        <span class="label">Состояние</span>
+                        <span id="status" class="value">Загрузка...</span>
+                    </div>
+                    <div class="info_item">
+                        <span class="label">Влажность</span>
+                        <span id="humidity" class="value">--%</span>
+                    </div>
+                </div>
+            </div>
+            <div class="forecast_container" id="forecast">
+        </div>
+    </main>
+    
+    <div class="time_card">
+
+
+    <div class="time_main">
+        <div class="time_info">
+            <span class="time_city" id="time-city">Душанбе</span>
+            <span class="time_date" id="time-date">--</span>
+        </div>
+        <div class="time_wrapper">
+            <span id="live-time" class="time_value">--:--:--</span>
+        </div>
+    </div>
+</div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
